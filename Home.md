@@ -1,7 +1,7 @@
 # Welcome to the Mathy Compiler wiki!
 
-[Installing dependencies](../Dependencies/)
+[Installing dependencies](./Dependencies/)
 
-[Compiling the project](../Compiling/)
+[Compiling the project](./Compiling/)
 
-[Syntax and features](../Syntax-and-features)
+[Syntax and features](./Syntax-and-features)
