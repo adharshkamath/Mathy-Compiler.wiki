@@ -1,4 +1,4 @@
-Welcome to the Mathy Compiler wiki!
+# Welcome to the Mathy Compiler wiki!
 
 [Installing dependencies](../Dependencies/)
 
