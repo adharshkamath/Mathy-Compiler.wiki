@@ -3,6 +3,8 @@
 * The types and dimensions of all the variables are inferred
 * The default type for all variables is the C-type float. This can be changed while compiling a file.
 * All the variables will have the same type
+* There is no type checking done. So for example, if you assign an array to a number, this compiler won't throw any errors but the C compiler obviously will.
+* Refer to benchmark/source for more examples of what can be done with this compiler
 
 ### Equation
 A simple equation can be written as:
@@ -35,3 +37,5 @@ Unicode characters can also be used:
 ```
 sum = Σ(a[i]) | 0<=i<=100
 ```
+The expression inside the sigma construct has to be a simple expression involving multiple terms and operators
+
