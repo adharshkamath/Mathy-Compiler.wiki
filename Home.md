@@ -5,3 +5,5 @@
 [Compiling the project](./Compiling/)
 
 [Syntax and features](./Syntax-and-features)
+
+[Grammar](./Grammar)
